@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|c:\\users\\nawan\\documents\\poo\\appexemplocadastrosql-main\\appexemplocadastrosql-main\\appexemplocadastro\\contexto\\pessoacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\contexto\\pessoacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\resources\\cadastro.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\resources\\cadastro.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\models\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\formulario\\formconsultacomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formconsultacomb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\formulario\\formconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formconsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\formulario\\formlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\formulario\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\formulario\\formcadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\appexemplocadastro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53345A54-D4C0-4523-B4A4-4E951DF2D03B}|AppExemploCadastro\\AppExemploCadastro.csproj|solutionrelative:appexemplocadastro\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Program.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Program.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Program.cs",
+              "RelativeToolTip": "AppExemploCadastro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T01:52:08.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cadastro.png - PNG [64x64, 32 bits, PNG]",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Resources\\cadastro.png",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Resources\\cadastro.png",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Resources\\cadastro.png - PNG [64x64, 32 bits, PNG]",
+              "RelativeToolTip": "AppExemploCadastro\\Resources\\cadastro.png - PNG [64x64, 32 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-06-26T01:52:04.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pessoa.cs",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Models\\Pessoa.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Models\\Pessoa.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Models\\Pessoa.cs",
+              "RelativeToolTip": "AppExemploCadastro\\Models\\Pessoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T01:51:57.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PessoaContext.cs",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Contexto\\PessoaContext.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Contexto\\PessoaContext.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Contexto\\PessoaContext.cs",
+              "RelativeToolTip": "AppExemploCadastro\\Contexto\\PessoaContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwEAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T01:49:42.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormConsultaComb.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormConsultaComb.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormConsultaComb.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormConsultaComb.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:38:31.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormConsulta.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormConsulta.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormConsulta.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormConsulta.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormConsulta.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:38:31.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormLista.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormLista.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormLista.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormLista.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormLista.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:38:31.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormCadastro.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Formulario\\FormCadastro.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Formulario\\FormCadastro.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Formulario\\FormCadastro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:38:31.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Form1.cs",
+              "RelativeDocumentMoniker": "AppExemploCadastro\\Form1.cs",
+              "ToolTip": "C:\\Users\\nawan\\Documents\\POO\\AppExemploCadastroSQL-main\\AppExemploCadastroSQL-main\\AppExemploCadastro\\Form1.cs [Design]",
+              "RelativeToolTip": "AppExemploCadastro\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:38:31.575Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 720,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
